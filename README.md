@@ -32,7 +32,8 @@ nothing is ever overwritten. Available in English and German.
 
 ## Installation
 
-1. Download the repository ("Code ▸ Download ZIP") and extract it.
+1. Download the [latest release](https://github.com/TBrownity/ffmpeg-context-menu/releases/latest)
+   ("Source code (zip)") and extract it.
 2. Double-click **`install.cmd`**.
 
 No admin rights, no account, no newsletter. FFmpeg is downloaded automatically
